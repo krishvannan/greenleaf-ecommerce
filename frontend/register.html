@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Create a GreenLeaf account." />
+    <title>Create Account | GreenLeaf</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="auth">
+    <main class="container">
+      <div class="panel" style="max-width: 540px; margin: 60px auto">
+        <span class="eyebrow">JOIN GREENLEAF</span>
+        <h1 style="margin: 6px 0 8px; font-size: 1.9rem">Create Account</h1>
+        <p class="muted" style="margin-bottom: 22px; font-size: 0.92rem">
+          Save your botanical favorites and track your shipments.
+        </p>
+        <form id="authForm">
+          <div class="formgrid">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input class="field" name="name" required placeholder="Jane Doe" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input class="field" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile" />
+            </div>
+            <div class="form-group full">
+              <label>Email Address *</label>
+              <input class="field" type="email" name="email" required placeholder="jane@example.com" />
+            </div>
+            <div class="form-group">
+              <label>Password *</label>
+              <input class="field" type="password" name="password" minlength="4" required placeholder="••••••••" />
+            </div>
+            <div class="form-group">
+              <label>Confirm Password *</label>
+              <input class="field" type="password" name="confirm" minlength="4" required placeholder="••••••••" />
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block" style="margin-top: 12px">Create Account</button>
+        </form>
+        <p style="text-align: center; margin-top: 20px; font-size: 0.9rem; color: var(--text-muted)">
+          Already have an account?
+          <a style="color: var(--green-primary); font-weight: 800" href="login.html">Sign In</a>
+        </p>
+      </div>
+    </main>
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/categories.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/wishlist.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/details.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

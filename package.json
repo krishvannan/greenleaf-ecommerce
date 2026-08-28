@@ -1,0 +1,25 @@
+{
+  "name": "greenleaf-plant-shop",
+  "version": "2.0.0",
+  "description": "GreenLeaf — A modern botanical plant shop e-commerce platform with modular frontend and scalable backend architecture.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "server": "node backend/server.js"
+  },
+  "keywords": [
+    "plants",
+    "ecommerce",
+    "botanical",
+    "greenleaf",
+    "express",
+    "vanilla-js"
+  ],
+  "author": "GreenLeaf Botanicals",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

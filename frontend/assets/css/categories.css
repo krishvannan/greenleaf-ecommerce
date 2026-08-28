@@ -1,0 +1,247 @@
+/* =========================================
+   PREMIUM BOTANICAL GREEN LIFESTYLE & CATEGORIES
+   ========================================= */
+.lifestyle-section {
+  padding: 65px 0 50px;
+}
+
+.lifestyle-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.lifestyle-tile {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-subtle);
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lifestyle-tile:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: #BED8C8;
+}
+
+.lifestyle-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3.8;
+  overflow: hidden;
+  background: var(--surface-mint);
+}
+
+.lifestyle-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lifestyle-tile:hover .lifestyle-img-wrap img {
+  transform: scale(1.06);
+}
+
+.lifestyle-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(6px);
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--green-primary);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(19, 38, 28, 0.08);
+  border: 1px solid var(--border-subtle);
+}
+
+.lifestyle-content {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.lifestyle-title {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  letter-spacing: -0.02em;
+}
+
+.lifestyle-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0 0 12px 0;
+  flex-grow: 1;
+}
+
+.lifestyle-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--green-accent);
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.lifestyle-link svg {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.2s ease;
+}
+
+.lifestyle-tile:hover .lifestyle-link svg {
+  transform: translateX(4px);
+}
+
+/* =========================================
+   DEDICATED CATEGORIES DISCOVERY PAGE
+   ========================================= */
+.category-discovery-list {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding-bottom: 60px;
+}
+
+.cat-discovery-card {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 30px;
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-subtle);
+  padding: 24px;
+  align-items: center;
+}
+
+.cat-discovery-banner {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.cat-discovery-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cat-discovery-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15, 44, 32, 0.82) 0%,
+    rgba(15, 44, 32, 0.25) 50%,
+    transparent 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.cat-discovery-banner-overlay h3 {
+  margin: 0 0 4px;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.cat-discovery-banner-overlay p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #D1E5D8;
+}
+
+.cat-discovery-products {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cat-discovery-products-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cat-discovery-products-head h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-ink);
+}
+
+.cat-discovery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.cat-mini-plant {
+  display: flex;
+  gap: 14px;
+  background: var(--surface-mint);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  align-items: center;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.cat-mini-plant:hover {
+  background: #DFECE3;
+  border-color: #BED8C8;
+  transform: translateY(-2px);
+}
+
+.cat-mini-plant img {
+  width: 65px;
+  height: 65px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
+
+.cat-mini-plant-info h5 {
+  margin: 0 0 3px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text-ink);
+}
+
+.cat-mini-plant-info .price {
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--green-primary);
+}
+
+.cat-mini-plant-info .care {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}

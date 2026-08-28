@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="GreenLeaf — Curated botanical boutique featuring pure indoor, flowering, succulent, and outdoor plants." />
+    <title>GreenLeaf — Pure Botanical Living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="home">
+    <main>
+      <!-- FULL-WIDTH CINEMATIC HERO -->
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="assets/images/banners/hero.jpg" alt="Botanical Living Space" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+          <div class="hero-content">
+            <span class="hero-eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+              GREEN LIVING, MADE SIMPLE
+            </span>
+            <h1 class="hero-title">Bring Nature<br />Home.</h1>
+            <p class="hero-desc">
+              Discover beautiful indoor and outdoor plants selected for beginners, busy homes and botanical lovers.
+            </p>
+            <div class="hero-actions">
+              <a class="btn hero-btn-primary" href="plants.html">Shop Plants</a>
+              <a class="btn hero-btn-secondary" href="categories.html">Explore Categories</a>
+            </div>
+            <div class="hero-benefits">
+              <div class="hero-benefit-item">
+                <span class="hero-benefit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12A10 10 0 0 1 12 2Z"></path><path d="M12 22V8"></path><path d="M12 8c0-3 3-5 5-5 0 2-2 5-5 5Z"></path></svg>
+                </span>
+                <span>Healthy Plants</span>
+              </div>
+              <div class="hero-benefit-sep"></div>
+              <div class="hero-benefit-item">
+                <span class="hero-benefit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </span>
+                <span>Secure Delivery</span>
+              </div>
+              <div class="hero-benefit-sep"></div>
+              <div class="hero-benefit-item">
+                <span class="hero-benefit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                </span>
+                <span>Care Guidance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDITORIAL: FIND YOUR PERFECT PLANT -->
+      <section class="section lifestyle-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">FIND YOUR PERFECT PLANT</span>
+              <h2 class="section-title">Curated for Every Space & Lifestyle</h2>
+              <p class="section-sub">
+                Handpicked botanical recommendations tailored to your room conditions, lighting levels, and lifestyle.
+              </p>
+            </div>
+            <a class="btn btn-secondary" href="categories.html">
+              All Categories →
+            </a>
+          </div>
+          <div id="lifestyleGrid" class="lifestyle-grid"></div>
+        </div>
+      </section>
+
+      <!-- FEATURED PLANTS (TOP 4) -->
+      <section class="section" style="background: var(--surface-mint); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">CURATED BOTANICALS</span>
+              <h2 class="section-title">Featured Plants</h2>
+              <p class="section-sub">Our most sought-after nursery specimens, nurtured to perfection.</p>
+            </div>
+            <a class="btn btn-light" href="plants.html">View All Plants</a>
+          </div>
+          <div id="featuredGrid" class="grid"></div>
+        </div>
+      </section>
+
+      <!-- EXPLORE THE COLLECTION (REMAINING 4 PLANTS) -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">EXPLORE THE COLLECTION</span>
+              <h2 class="section-title">Botanical Highlights</h2>
+              <p class="section-sub">Unique foliage and flowering species to complete your green sanctuary.</p>
+            </div>
+          </div>
+          <div id="collectionGrid" class="grid"></div>
+        </div>
+      </section>
+
+      <!-- THE GREENLEAF PROMISE / TRUST SECTION -->
+      <section class="section" style="background: var(--surface-mint); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+        <div class="container">
+          <div class="section-head center">
+            <span class="eyebrow">THE GREENLEAF PROMISE</span>
+            <h2 class="section-title">Why Choose GreenLeaf?</h2>
+            <p class="section-sub">Every plant is cultivated with organic care and delivered with botanical protection.</p>
+          </div>
+          <div class="purpose-grid">
+            <div class="purpose-card">
+              <div class="purpose-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12A10 10 0 0 1 12 2Z"></path>
+                  <path d="M12 22V8"></path>
+                  <path d="M12 8c0-3 3-5 5-5 0 2-2 5-5 5Z"></path>
+                </svg>
+              </div>
+              <h3>Healthy Plants Guaranteed</h3>
+              <p>Organically propagated in climate-controlled nurseries and inspected for vital root strength before shipment.</p>
+            </div>
+            <div class="purpose-card">
+              <div class="purpose-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <h3>Custom Protective Crates</h3>
+              <p>Engineered shock-absorbing botanical packaging that keeps foliage hydrated and soil completely intact in transit.</p>
+            </div>
+            <div class="purpose-card">
+              <div class="purpose-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <h3>Lifetime Care Guidance</h3>
+              <p>Complimentary access to plant care advice, seasonal watering schedules, and specialist support for every specimen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="section">
+        <div class="container">
+          <div class="panel" style="background: var(--green-primary); color: #ffffff; padding: 45px 36px; border-color: rgba(255, 255, 255, 0.1);">
+            <span class="eyebrow" style="color: #8CE4B1">STAY GROWING</span>
+            <h2 style="color: #ffffff; font-size: 2.1rem; margin: 8px 0 10px">Plant Care Tips & Seasonal Inspiration</h2>
+            <p style="color: #D1E5D8; max-width: 540px; margin-bottom: 24px; line-height: 1.65; font-size: 0.96rem;">
+              Receive expert seasonal guides, sunlight diagnostics, and member-exclusive botanical previews directly in your inbox.
+            </p>
+            <form
+              onsubmit="
+                event.preventDefault();
+                if (this.checkValidity()) {
+                  this.reset();
+                  toast('Thank you for subscribing to GreenLeaf!');
+                } else this.reportValidity();
+              "
+              style="display: flex; gap: 10px; max-width: 500px; flex-wrap: wrap;"
+            >
+              <input
+                class="field"
+                type="email"
+                required
+                placeholder="Enter your email address"
+                style="flex: 1; min-width: 220px; background: #ffffff; color: var(--text-ink);"
+              />
+              <button class="btn btn-buy" style="padding: 11px 24px;">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/categories.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/wishlist.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/details.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

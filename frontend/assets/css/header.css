@@ -1,0 +1,317 @@
+/* =========================================
+   PREMIUM BOTANICAL GREEN HEADER & NAVBAR ALIGNMENT
+   ========================================= */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--bg-ivory-alpha);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: all 0.3s ease;
+}
+
+.header .container {
+  width: min(1360px, 94%);
+}
+
+.nav {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Left Section: Logo + Navlinks */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Brand Wordmark */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: var(--green-primary);
+  white-space: nowrap;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+}
+
+.logo-leaf {
+  color: var(--green-accent);
+  display: flex;
+  align-items: center;
+}
+
+.logo-leaf svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Nav Links */
+.navlinks {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.navlinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-ink);
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.navlinks a svg {
+  width: 16px;
+  height: 16px;
+  color: var(--text-ink);
+  transition: color 0.2s ease;
+}
+
+.navlinks a:hover {
+  color: var(--green-primary);
+  background: var(--surface-mint);
+}
+
+.navlinks a.active {
+  color: var(--green-primary);
+  background: #E3EDE6;
+  font-weight: 700;
+  border: 1px solid var(--surface-mint-border);
+}
+
+.navlinks a.active svg {
+  color: var(--green-primary);
+}
+
+/* Right Section: Search + Wishlist + Cart + Account */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  justify-content: flex-end;
+  max-width: 580px;
+}
+
+/* Search Pill Input */
+.search {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+}
+
+.search input {
+  width: 100%;
+  border: 1px solid var(--border-subtle);
+  border-radius: 99px;
+  padding: 7px 14px 7px 34px;
+  background: var(--surface-white);
+  outline: none;
+  font-size: 0.84rem;
+  color: var(--text-ink);
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(19, 38, 28, 0.02);
+}
+
+.search input::placeholder {
+  color: #7E9689;
+}
+
+.search input:focus {
+  border-color: var(--green-accent);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(45, 125, 82, 0.12);
+}
+
+.search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.search-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.search-suggestions {
+  position: absolute;
+  top: 44px;
+  left: 0;
+  right: 0;
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-elevated);
+  display: none;
+  z-index: 70;
+  overflow: hidden;
+  max-height: 380px;
+}
+
+.suggest {
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  transition: background 0.15s ease;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.suggest:last-child {
+  border-bottom: none;
+}
+
+.suggest:hover {
+  background: var(--surface-mint);
+}
+
+.suggest-img {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.suggest-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--text-ink);
+}
+
+.suggest-cat {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Actions Group */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconbtn {
+  border: 1px solid transparent;
+  background: transparent;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-ink);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+}
+
+.iconbtn:hover {
+  background: var(--surface-mint);
+  color: var(--green-primary);
+  border-color: var(--surface-mint-border);
+  transform: translateY(-1px);
+}
+
+.iconbtn .header-icon {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+}
+
+/* Badges */
+.badge {
+  display: none;
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  background: var(--green-accent);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  min-width: 17px;
+  height: 17px;
+  border-radius: 99px;
+  padding: 0 4px;
+  box-shadow: 0 2px 6px rgba(45, 125, 82, 0.35);
+  border: 1.5px solid var(--bg-ivory);
+  box-sizing: border-box;
+  line-height: 1;
+}
+
+.badge.show {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* User Account Button Pill */
+.user-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border-radius: 99px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  background: #E8F2EC;
+  color: var(--green-primary);
+  border: 1px solid #D1E5D8;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.user-btn svg {
+  width: 16px;
+  height: 16px;
+  color: var(--green-primary);
+}
+
+.user-btn:hover {
+  background: var(--green-primary);
+  color: #ffffff;
+  border-color: var(--green-primary);
+}
+
+.user-btn:hover svg {
+  color: #ffffff;
+}
+
+.hamb {
+  display: none;
+  border: 0;
+  background: transparent;
+  padding: 8px;
+  color: var(--text-ink);
+  border-radius: var(--radius-sm);
+}
+
+.hamb svg {
+  width: 22px;
+  height: 22px;
+}

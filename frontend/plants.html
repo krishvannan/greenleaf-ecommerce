@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Browse our curated collection of 8 botanical plant specimens." />
+    <title>All Plants | GreenLeaf Botanical Boutique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="plants">
+    <main class="container">
+      <div class="page-title">
+        <span class="eyebrow">BOTANICAL CATALOG</span>
+        <h1>Explore All Plants</h1>
+        <p>Hand-nurtured botanical specimens selected for home interiors, balconies, and sunny corners.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-search-wrap">
+          <span class="filter-search-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            id="productSearch"
+            placeholder="Search by name, care level, sunlight requirement..."
+          />
+        </div>
+        <select id="categoryFilter" class="filter-select">
+          <option value="">All Categories</option>
+          <option value="Flowering Plants">Flowering Plants</option>
+          <option value="Indoor Plants">Indoor Plants</option>
+          <option value="Outdoor Plants">Outdoor Plants</option>
+          <option value="Succulents">Succulents</option>
+        </select>
+        <select id="priceFilter" class="filter-select">
+          <option value="">Any Price</option>
+          <option value="500">Under ₹500</option>
+          <option value="500-1000">₹500 – ₹1,000</option>
+          <option value="1000-2000">Above ₹1,000</option>
+        </select>
+        <select id="sortFilter" class="filter-select">
+          <option value="">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="rating">Highest Rated</option>
+          <option value="discount">Biggest Discount</option>
+        </select>
+      </div>
+
+      <div id="productGrid" class="grid"></div>
+    </main>
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/categories.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/wishlist.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/details.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
